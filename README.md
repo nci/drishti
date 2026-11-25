@@ -58,7 +58,7 @@ by Julia Behnsen, University of Liverpool
 https://datanywhere.liv.ac.uk/?linkid=KZi4zr6VWWV/R+cA7OjSmYRTYv/iF7PSuIDODS6ncAGbVD1en/7ZcA -->
 
 ## Acknowledgements
-Jing LU contributed to the ideas, feedback and performance testing of surface visualization module.
+Jing LU contributed to the ideas, feedback and performance testing of the software.
 
 ## Basics of Drishti
 by Bailey Lovett<br>

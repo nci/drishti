@@ -78,7 +78,6 @@ HEADERS += global.h \
 	    volumefilemanager.h \
 	    volumedata.h \ 
 	    volinterface.h \
- 	    lookuptable.h \
             scriptsplugin.h \
             pyplugininterface.h \
             ../../common/src/widgets/streamredirect.h \

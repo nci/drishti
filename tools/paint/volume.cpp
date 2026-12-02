@@ -180,13 +180,12 @@ Volume::setFile(QString volfile)
   
   m_fileName = volfile;
 
-  //int voxelType = StaticFunctions::getPvlVoxelTypeFromHeader(volfile);
-  //int headerSize = StaticFunctions::getPvlHeadersizeFromHeader(volfile);
   if (StaticFunctions::checkExtension(volfile, ".pvl.nc"))
     {
       QStringList pvlnames = StaticFunctions::getPvlNamesFromHeader(volfile);
       if (pvlnames.count() > 0)
 	m_pvlFileManager.setFilenameList(pvlnames);
+      headerSize = StaticFunctions::getPvlHeadersizeFromHeader(volfile);
     }
   else
     {
